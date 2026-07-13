@@ -1,0 +1,291 @@
+{
+    "metadata_rules": [
+        {
+            "document_name": "Vehicle Ownership Communication Letter",
+            "document_type": "Customer Communication",
+            "business_unit": "Customer Experience",
+            "template_id": "RE-OWN-001",
+            "version": "",
+            "language": "English",
+            "channel": "",
+            "page_count": ""
+        }
+    ],
+    "xml_mapping_rules": [
+        {
+            "rule_id": "DAT001",
+            "category": "XML_MAPPING",
+            "description": "Customer full name",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Customer Name",
+            "xml_tag": "CUSTOMER_NAME",
+            "mandatory": true,
+            "data_type": "Text"
+        },
+        {
+            "rule_id": "DAT002",
+            "category": "XML_MAPPING",
+            "description": "Address line 1",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Customer Address Line 1",
+            "xml_tag": "ADDRESS_LINE_1",
+            "mandatory": true,
+            "data_type": "Text"
+        },
+        {
+            "rule_id": "DAT003",
+            "category": "XML_MAPPING",
+            "description": "Address line 2",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Customer Address Line 2",
+            "xml_tag": "ADDRESS_LINE_2",
+            "mandatory": false,
+            "data_type": "Text"
+        },
+        {
+            "rule_id": "DAT004",
+            "category": "XML_MAPPING",
+            "description": "Customer city",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "City",
+            "xml_tag": "CITY",
+            "mandatory": true,
+            "data_type": "Text"
+        },
+        {
+            "rule_id": "DAT005",
+            "category": "XML_MAPPING",
+            "description": "Customer state",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "State",
+            "xml_tag": "STATE",
+            "mandatory": true,
+            "data_type": "Text"
+        },
+        {
+            "rule_id": "DAT006",
+            "category": "XML_MAPPING",
+            "description": "Postal code",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "PIN Code",
+            "xml_tag": "PIN_CODE",
+            "mandatory": true,
+            "data_type": "6 Digits"
+        },
+        {
+            "rule_id": "DAT007",
+            "category": "XML_MAPPING",
+            "description": "Vehicle registration number",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Vehicle Registration Number",
+            "xml_tag": "REGISTRATION_NO",
+            "mandatory": true,
+            "data_type": "Text"
+        },
+        {
+            "rule_id": "DAT008",
+            "category": "XML_MAPPING",
+            "description": "Vehicle chassis number",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Chassis Number",
+            "xml_tag": "CHASSIS_NO",
+            "mandatory": true,
+            "data_type": "Text"
+        },
+        {
+            "rule_id": "DAT009",
+            "category": "XML_MAPPING",
+            "description": "Vehicle engine number",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Engine Number",
+            "xml_tag": "ENGINE_NO",
+            "mandatory": true,
+            "data_type": "Text"
+        },
+        {
+            "rule_id": "DAT010",
+            "category": "XML_MAPPING",
+            "description": "Dealer information",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Dealer Name",
+            "xml_tag": "DEALER_NAME",
+            "mandatory": false,
+            "data_type": "Text"
+        },
+        {
+            "rule_id": "DAT011",
+            "category": "XML_MAPPING",
+            "description": "Date shown on letter",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Letter Date",
+            "xml_tag": "LETTER_DATE",
+            "mandatory": true,
+            "data_type": "DD-MMM-YYYY"
+        },
+        {
+            "rule_id": "DAT012",
+            "category": "XML_MAPPING",
+            "description": "Letter reference number",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Reference Number",
+            "xml_tag": "REFERENCE_NO",
+            "mandatory": true,
+            "data_type": "Alphanumeric"
+        },
+        {
+            "rule_id": "DAT013",
+            "category": "XML_MAPPING",
+            "description": "Unique customer identifier",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Customer ID",
+            "xml_tag": "CUSTOMER_ID",
+            "mandatory": false,
+            "data_type": "Alphanumeric"
+        },
+        {
+            "rule_id": "DAT014",
+            "category": "XML_MAPPING",
+            "description": "Alternate customer identifier",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Customer Number",
+            "xml_tag": "CUSTOMER_NUMBER",
+            "mandatory": false,
+            "data_type": "Alphanumeric"
+        },
+        {
+            "rule_id": "DAT015",
+            "category": "XML_MAPPING",
+            "description": "Customer email address",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Email Address",
+            "xml_tag": "EMAIL_ID",
+            "mandatory": false,
+            "data_type": "Email Format"
+        },
+        {
+            "rule_id": "DAT016",
+            "category": "XML_MAPPING",
+            "description": "Customer classification",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Customer Type",
+            "xml_tag": "CUSTOMER_TYPE",
+            "mandatory": false,
+            "data_type": "Text"
+        },
+        {
+            "rule_id": "DAT017",
+            "category": "XML_MAPPING",
+            "description": "Loyalty program level",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Loyalty Level",
+            "xml_tag": "LOYALTY_LEVEL",
+            "mandatory": false,
+            "data_type": "Text"
+        },
+        {
+            "rule_id": "DAT018",
+            "category": "XML_MAPPING",
+            "description": "Vehicle warranty status",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Warranty Status",
+            "xml_tag": "WARRANTY_STATUS",
+            "mandatory": false,
+            "data_type": "ACTIVE / EXPIRED"
+        },
+        {
+            "rule_id": "DAT019",
+            "category": "XML_MAPPING",
+            "description": "Warranty expiry date",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Warranty Expiry Date",
+            "xml_tag": "WARRANTY_EXPIRY_DATE",
+            "mandatory": false,
+            "data_type": "DD-MMM-YYYY"
+        },
+        {
+            "rule_id": "DAT020",
+            "category": "XML_MAPPING",
+            "description": "Next service due date",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Service Due Date",
+            "xml_tag": "SERVICE_DUE_DATE",
+            "mandatory": false,
+            "data_type": "DD-MMM-YYYY"
+        },
+        {
+            "rule_id": "DAT021",
+            "category": "XML_MAPPING",
+            "description": "Insurance policy status",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Insurance Status",
+            "xml_tag": "INSURANCE_STATUS",
+            "mandatory": false,
+            "data_type": "ACTIVE / EXPIRED"
+        },
+        {
+            "rule_id": "DAT022",
+            "category": "XML_MAPPING",
+            "description": "Insurance expiry date",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Insurance Expiry Date",
+            "xml_tag": "INSURANCE_EXPIRY_DATE",
+            "mandatory": false,
+            "data_type": "DD-MMM-YYYY"
+        },
+        {
+            "rule_id": "DAT023",
+            "category": "XML_MAPPING",
+            "description": "Promotion eligibility flag",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Promotion Eligible",
+            "xml_tag": "PROMOTION_ELIGIBLE",
+            "mandatory": false,
+            "data_type": "YES / NO"
+        },
+        {
+            "rule_id": "DAT024",
+            "category": "XML_MAPPING",
+            "description": "Promotion validity date",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Promotion End Date",
+            "xml_tag": "PROMOTION_END_DATE",
+            "mandatory": false,
+            "data_type": "DD-MMM-YYYY"
+        },
+        {
+            "rule_id": "DAT025",
+            "category": "XML_MAPPING",
+            "description": "Dealer contact information",
+            "severity": "HIGH",
+            "priority": 1,
+            "field_name": "Dealer Contact",
+            "xml_tag": "DEALER_CONTACT",
+            "mandatory": false,
+            "data_type": "Text"
+        }
+    ]
+}
